@@ -34,3 +34,47 @@ body {
     height: 4px;
     margin: 2px auto 0;
 }
+
+/* Website colours and layout */
+body {
+    background-color: #edf2f7;
+    color: #162f4f;
+    min-height: 100vh;
+}
+
+/* Navigation bar */
+.navbar {
+    background-color: #162f4f !important;
+}
+
+.navbar a {
+    color: white;
+}
+
+.navbar a:hover {
+    color: #cbd5e1;
+}
+
+/* Page headings */
+h1, h2, h3 {
+    color: #162f4f;
+}
+
+/* Tables */
+.table {
+    background-color: white;
+}
+
+/* Forms */
+.form-control {
+    border-radius: 5px;
+}
+
+/* Footer */
+footer {
+    background-color: #162f4f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
