@@ -1,0 +1,41 @@
+header {
+    background-color: #162f50;
+    color: white;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 30px;
+    min-height: 75vh;
+}
+
+footer {
+    background-color: #162f50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+nav button {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}

@@ -46,3 +46,25 @@ The project can be improved in future releases by adding a database to keep tick
 ## Live Website
 
 https://infr3120-fall26-project-pt0j.onrender.com
+
+## Deployment
+
+The Campus IT Help Desk application is hosted on Render.
+
+### Live Website
+
+https://infr3120-fall26-project-jule.onrender.com
+
+### GitHub Repository
+
+https://github.com/goaduamah/INFR3120-Fall26-Project
+
+### Backend Deployment Settings
+
+- Hosting Platform: Render
+- Runtime: Node.js
+- Branch: main
+- Build Command: npm install
+- Start Command: npm start
+
+The Angular frontend deployment will be completed after integration.

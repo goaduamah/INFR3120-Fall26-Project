@@ -76,6 +76,12 @@ app.use('/users', usersRouter);
 // Handle login and registration requests
 app.use('/auth', authRouter);
 
+// Serve the Angular frontend
+app.use(express.static(path.join(__dirname, 'frontend/dist/frontend/browser')));
+
+app.get(['/login', '/register'], function(req, res) {
+  res.sendFile(path.join(__dirname, 'frontend/dist/frontend/browser/index.html'));
+});
 
 // catch 404 and forward to error handler
 app.use(function(req, res, next) {
