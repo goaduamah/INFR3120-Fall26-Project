@@ -4,6 +4,14 @@ var path = require('path');
 var cookieParser = require('cookie-parser');
 var logger = require('morgan');
 
+// Load environment variables from the .env file
+require('dotenv').config();
+
+// Connect the application to the MongoDB database
+var connectDB = require('./config/db');
+connectDB();
+
+
 var indexRouter = require('./routes/index');
 var usersRouter = require('./routes/users');
 
