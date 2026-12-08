@@ -70,4 +70,41 @@ router.post('/login', (req, res, next) => {
     })(req, res, next);
 });
 
+
+
+// Check whether a user is logged in
+router.get('/status', (req, res) => {
+    if (req.isAuthenticated()) {
+        return res.json({
+            authenticated: true,
+            user: {
+                id: req.user._id,
+                name: req.user.name,
+                email: req.user.email
+            }
+        });
+    }
+
+    res.json({
+        authenticated: false
+    });
+});
+
+// Log out the current user
+router.post('/logout', (req, res, next) => {
+    req.logout((error) => {
+        if (error) {
+            return next(error);
+        }
+
+        req.session.destroy(() => {
+            res.clearCookie('connect.sid');
+            res.json({
+                message: 'Logged out successfully'
+            });
+        });
+    });
+});
+
+
 module.exports = router;
