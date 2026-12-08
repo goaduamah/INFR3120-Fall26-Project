@@ -32,7 +32,7 @@ export class Login {
       password: this.password
     }).subscribe({
       next: () => {
-        this.router.navigate(['/']);
+    window.location.href = '/dashboard';  
       },
       error: (error) => {
         this.errorMessage = error.error?.message || 'Login failed';
