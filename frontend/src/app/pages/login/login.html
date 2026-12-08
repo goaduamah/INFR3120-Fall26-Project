@@ -3,13 +3,14 @@
     <h2>Welcome Back</h2>
     <p>Sign in to your Campus IT Help Desk account.</p>
 
-    <form>
+    <form (ngSubmit)="onLogin()">
       <div class="form-group">
         <label for="email">Email Address</label>
         <input
           type="email"
           id="email"
           name="email"
+          [(ngModel)]="email"
           placeholder="Enter your email"
           required
         />
@@ -20,7 +21,8 @@
         <input
           type="password"
           id="password"
-          name="password"
+          name="password" 
+          [(ngModel)]="password"
           placeholder="Enter your password"
           required
         />
@@ -28,6 +30,11 @@
 
       <button type="submit">Sign In</button>
     </form>
+
+
+    <p *ngIf="errorMessage" class="error-message">
+     {{ errorMessage }}
+    </p>
 
     <p class="auth-link">
       Don't have an account?

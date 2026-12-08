@@ -3,13 +3,14 @@
     <h2>Create Account</h2>
     <p>Register for the Campus IT Help Desk.</p>
 
-    <form>
+    <form (ngSubmit)="onRegister()">
       <div class="form-group">
         <label for="name">Full Name</label>
         <input
           type="text"
           id="name"
           name="name"
+          [(ngModel)]="name"
           placeholder="Enter your full name"
           required
         />
@@ -21,6 +22,7 @@
           type="email"
           id="email"
           name="email"
+          [(ngModel)]="email"
           placeholder="Enter your email"
           required
         />
@@ -32,6 +34,7 @@
           type="password"
           id="password"
           name="password"
+          [(ngModel)]="password"
           placeholder="Create a password"
           required
         />
@@ -39,6 +42,15 @@
 
       <button type="submit">Create Account</button>
     </form>
+
+
+    <p *ngIf="errorMessage" class="error-message">
+  {{ errorMessage }}
+</p>
+
+<p *ngIf="successMessage" class="success-message">
+  {{ successMessage }}
+</p>
 
     <p class="auth-link">
       Already have an account?
